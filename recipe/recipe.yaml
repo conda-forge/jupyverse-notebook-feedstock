@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.3"
+  version: "0.1.4"
 
 package:
   name: jupyverse-notebook
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/jupyverse-notebook/jupyverse_notebook-${{ version }}.tar.gz
-    sha256: 38ce57d9f967a8ea98510d12d7055cf57b56902b709ebbdd065affacfdee9585
+    sha256: 317e88e493bfbb35045ef0118d45fec98d8a880e8038d9839ae557a0af3e58b1
 
 build:
   noarch: python
@@ -26,7 +26,7 @@ requirements:
     - python >=${{ python_min }}
     - fastapi-core
     - jupyverse-auth >=0.2.0,<0.3.0
-    - jupyverse-api >=0.15.0,<0.16.0
+    - jupyverse-api >=0.15.0,<0.17.0
 
 tests:
   - python:
